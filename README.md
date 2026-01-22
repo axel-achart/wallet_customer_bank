@@ -117,7 +117,7 @@ Les objectifs principaux sont :
 
 ### Contenu du projet
 
-Le projet comprend deux carnets d'analyse principaux :
+Le projet comprend deux notebooks d'analyse principaux :
 
 **analyse.ipynb** - Analyse des données et notation de risque
 - Exploration et évaluation de la qualité des données
@@ -134,8 +134,8 @@ Le projet comprend deux carnets d'analyse principaux :
 - Indicateurs clés de performance et ROI attendu
 
 ### Dataset
-L'ensemble de données comprend plus de 1 000 dossiers clients bancaires anonymisés contenant :
-- Informations personnelles (âge, sexe, coordonnées)
+L'ensemble de données comprend plus de 1 000 dossiers clients bancaires contenant :
+- Informations personnelles
 - Données de compte (type de compte, solde, date d'ouverture)
 - Historique des transactions (type, montant, dates)
 - Informations sur les prêts (montant, statut, taux d'intérêt, date d'approbation)
@@ -188,6 +188,6 @@ Les carnets sont entièrement documentés avec des commentaires en français et 
 
 ### Objectifs d'apprentissage personnels
 
-Ce projet représente une exploration pratique de l'analyse de données, de l'optimisation SQL et de l'intelligence d'affaires. Il combine le développement de compétences techniques avec une connaissance du domaine dans l'évaluation des risques financiers. Le projet démontre la capacité à transformer des données complexes en informations commerciales significatives qui pilotent la prise de décision.
+Ce projet représente une exploration pratique de l'analyse de données, de l'optimisation SQL. Il combine le développement de compétences techniques avec une connaissance du domaine dans l'évaluation des risques financiers. Le projet démontre la capacité à transformer des données complexes en informations commerciales significatives qui pilotent la prise de décision.
 
 Ce travail reflète ma curiosité pour les applications concrètes des données, mon ambition de maîtriser les outils d'analyse modernes, et ma volonté d'apprendre des domaines complexes comme la gestion des risques financiers. C'est une étape dans mon développement professionnel en tant qu'analyste de données.
